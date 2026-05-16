@@ -1,0 +1,133 @@
+# =========================
+
+# Dependencies
+
+# =========================
+
+node_modules/
+
+# =========================
+
+# Build files
+
+# =========================
+
+dist/
+build/
+coverage/
+
+# =========================
+
+# Environment variables
+
+# =========================
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================
+
+# Logs
+
+# =========================
+
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+
+# OS files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# IDE / Editor
+
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+
+# TypeScript
+
+# =========================
+
+*.tsbuildinfo
+
+# =========================
+
+# Vite
+
+# =========================
+
+.vite/
+
+# =========================
+
+# Cache
+
+# =========================
+
+.cache/
+.parcel-cache/
+
+# =========================
+
+# Runtime files
+
+# =========================
+
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# =========================
+
+# Optional generated uploads
+
+# =========================
+
+uploads/
+temp/
+
+# =========================
+
+# Testing
+
+# =========================
+
+coverage/
+.nyc_output/
+
+# =========================
+
+# MongoDB local files
+
+# =========================
+
+data/
+mongodb-data/
+
+# =========================
+
+# Misc
+
+# =========================
+
+*.tgz
+*.zip
+*.rar
